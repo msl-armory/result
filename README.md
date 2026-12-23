@@ -199,5 +199,11 @@ A `Failure` always carries at least one error. The factories enforce it, and the
 
 `Success` equality is the payload's. It delegates to `EqualityComparer<T>.Default`, so two successes are equal exactly when their values are. A payload that compares by reference keeps comparing by reference here. `Sequence` returns `Result<ImmutableArray<T>>`, and `ImmutableArray<T>` compares its underlying array by reference. Two structurally identical successes are therefore not `==`. Compare those payloads with `SequenceEqual` through `Match`.
 
+## Contributing
+
+[CONTRIBUTING](https://github.com/msl-armory/result/blob/main/CONTRIBUTING.md) says how to build and test Results, and what a pull request needs. Report a vulnerability privately, as [SECURITY](https://github.com/msl-armory/result/blob/main/SECURITY.md) describes.
+
+[ARCHITECTURE](https://github.com/msl-armory/result/blob/main/ARCHITECTURE.md) explains how the parts fit together. [GOVERNANCE](https://github.com/msl-armory/result/blob/main/GOVERNANCE.md) says how decisions are made, and [ACCESSIBILITY](https://github.com/msl-armory/result/blob/main/ACCESSIBILITY.md) says how to report a barrier. Everyone who takes part follows the [code of conduct](https://github.com/msl-armory/result/blob/main/CODE_OF_CONDUCT.md).
+
 ---
 [Repository](https://github.com/msl-armory/result) · [NuGet](https://www.nuget.org/packages/MSL.Results/) · [MIT License](https://github.com/msl-armory/result/blob/main/LICENSE) · [Report an issue](https://github.com/msl-armory/result/issues)
